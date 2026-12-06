@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0
+
+For OpenCloud 9.1.x (OpenCloud Web 8.2).
+
+- Built with OpenCloud Web 8.2 and the new extension SDK, which bundles the app as an ES module
+  loaded via module federation
+- No longer loads in OpenCloud 4.x and 5.x, use version 0.1.0 there
+
 ## 0.1.0
 
 First release, for OpenCloud 4.0.x (OpenCloud Web 4.2).

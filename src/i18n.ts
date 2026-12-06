@@ -22,11 +22,10 @@ const stringify = (params?: Params) =>
  */
 export const useTranslator = (): Translator => {
   const gettext = useGettext()
-  // Vue escapes text interpolation itself, so gettext must not escape parameters a second time
+  // vue3-gettext does not escape parameters, Vue escapes text interpolation itself
   return {
-    t: (msgid, params) => gettext.$gettext(msgid, stringify(params), true),
-    tn: (singular, plural, n, params) =>
-      gettext.$ngettext(singular, plural, n, stringify(params), true),
+    t: (msgid, params) => gettext.$gettext(msgid, stringify(params)),
+    tn: (singular, plural, n, params) => gettext.$ngettext(singular, plural, n, stringify(params)),
     get language() {
       return gettext.current
     }

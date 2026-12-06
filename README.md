@@ -13,7 +13,7 @@ as a `.members` file and shared with OpenCloud's built-in sharing.
 
 ## Compatibility
 
-Built for **OpenCloud 4.0.x** (OpenCloud Web 4.2). Newer versions are untested.
+Built for **OpenCloud 9.1.x** (OpenCloud Web 8.2). For OpenCloud 4.0.x, use version 0.1.0.
 
 ## Installation
 
